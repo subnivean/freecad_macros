@@ -482,7 +482,7 @@ def parse(pathobj):
                     if 'Y' in gc.Parameters:
                         starty = gc.Parameters['Y']
                     if startx is not None and starty is not None:
-                        out += f"G0 X{startx:.3f} Y{starty:.3f} (MSK Addition)\n"
+                        out += f"G0 X{startx:.3f} Y{starty:.3f}\n"
                         got_startxy = True
                         break
 
